@@ -35,5 +35,8 @@ Then run the scripts with root privileges (required for raw packet sniffing):
 sudo venv/bin/python wifi_monitor.py
 ```
 
-## License
-This project is licensed under the Apache 2.0 License - see the [LICENSE](LICENSE) file for details.
+---
+
+Copyright © 2026 Dan Park.
+Released under the [Apache License 2.0](LICENSE).
+Made with ❤️ in California.
